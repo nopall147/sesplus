@@ -1,0 +1,22 @@
+.hover-opacity:hover {
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.hover-scale:hover {
+  transform: scale(1.02);
+  transition: transform 0.2s;
+}
+
+.rounded-lg {
+  border-radius: 12px;
+}
+
+.stat-card {
+  transition: all 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1) !important;
+}

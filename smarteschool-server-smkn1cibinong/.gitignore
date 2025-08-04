@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+
+# AdonisJS temporary files
+tmp/
+
+# Environment variables - JANGAN pernah di-commit!
+.env
+.env.*  # Jika kamu nanti pakai .env.local, .env.production, dll
+
+# Database lokal (jangan masuk ke Git)
+database/*.sqlite
+
+# Upload folder (runtime-generated)
+public/uploads/
+
+# Data NLP (jika bersifat lokal/sensitif)
+app/Data/nlp.json
+
+# VS Code config (lokal per user)
+.vscode/
